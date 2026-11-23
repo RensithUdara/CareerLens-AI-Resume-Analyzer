@@ -10,7 +10,4 @@ backend/uploads/*
 !backend/uploads/.gitkeep
 backend/reports/*
 !backend/reports/.gitkeep
-.env
-.env.*
-.env.local
-.env.production
+config.bat
