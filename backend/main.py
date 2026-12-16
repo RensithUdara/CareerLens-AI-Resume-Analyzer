@@ -5,6 +5,7 @@ Jinja2 frontend pages.
 
 Run with:  uvicorn main:app --reload
 """
+import utils.net
 import utils.clients
 import utils.http_session
 import utils.transport
